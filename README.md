@@ -1,5 +1,4 @@
 # Technical-Write-up
-Perfect 👍 Let’s build a **ready-to-use `README.md`** for your `Kimani` repo (the calculator project). This one is ATS-clean, recruiter-friendly, and shows off your GitHub project nicely.
 
 ---
 
@@ -102,7 +101,3 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ---
 
-👉 You can just copy this into a new file named `README.md` inside your repo and commit it.  
-
-Would you like me to also **add a “Future Improvements” section** (like adding more operations, error handling, or GUI with Tkinter), so it looks even more professional to recruiters?
-```
